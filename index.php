@@ -1,5 +1,10 @@
 <?php require_once __DIR__ . '/includes/header.php'; ?>
 
+<!-- Banner topo com margem de 40px -->
+<div class="top-banner-wrapper">
+  <img src="<?= base_url('assets/img/Banner Shark.png') ?>" alt="Banner Shark" class="top-banner-img">
+</div>
+
     <meta property="og:url" content="https://sharkeys.gamer.gd/" />
     <meta property="og:image" content="https://imgur.com/a/KppZ27f" />
   	<meta property="og:description" content="Loja nova, segura e simples de se comprar." />
@@ -111,6 +116,10 @@ $products = $stmt->fetchAll();
 </div>
 
 <style>
+/* Banner topo 40px de margem */
+.top-banner-wrapper { margin: 40px; }
+.top-banner-img { display:block; width:100%; height:auto; }
+
 /* Logo Banner Animado */
 .logo-banner {
   background: linear-gradient(135deg, rgba(106, 171, 194, 0.1), rgba(139, 197, 212, 0.1));
